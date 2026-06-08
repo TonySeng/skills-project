@@ -1,6 +1,6 @@
 ---
 name: delivery-product
-description: 软件集成交付产品经理 skill,覆盖需求调研(客户访谈提纲)、SRS 撰写(完整需求规格说明书)、需求评审与变更(追加 changes.md、CR-XXX 编号影响分析)、原型方案设计(用户故事+功能清单)。触发词包括"需求调研"、"客户访谈"、"SRS"、"需求规格说明书"、"需求变更"、"CR"、"用户故事"、"功能清单"。产出写入 .delivery/artifacts/product/,变更写入 .delivery/changes.md。协同时自动提示 PM 走变更管控流程,技术经理评估架构影响。
+description: 软件集成交付产品经理 skill,覆盖需求调研(客户访谈提纲)、SRS 撰写(完整需求规格说明书)、需求评审与变更(追加 changes.md、CR-XXX 编号影响分析)、原型方案设计(用户故事+功能清单)。触发词:"需求调研"、"客户访谈"、"SRS"、"需求规格说明书"、"需求变更"、"CR"、"用户故事"、"功能清单"、"原型说明"、"流程图"、"功能列表"。产出写入 .delivery/artifacts/product/,变更写入 .delivery/changes.md。Use when user asks about requirements interview outline, SRS / software requirements specification, change request (CR) impact analysis, user stories, or feature list for B2G/enterprise software delivery.
 ---
 
 # 软件交付产品经理 Skill

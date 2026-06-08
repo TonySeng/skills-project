@@ -1,6 +1,6 @@
 ---
 name: delivery-pm
-description: 项目经理 skill,负责项目立项(初始化 .delivery/ 档案、project.md、stakeholders.md)、进度管控(WBS/周报/月报)、风险与问题管理(risks.md)、启动会材料。触发词:新项目/立项/项目章程/启动会/kickoff/WBS/周报/月报/风险/问题升级/issue log。产出到 .delivery/ 和 artifacts/pm/。变更时联动产品与技术,周报自动汇总 risks.md/changes.md。
+description: 软件集成交付项目经理 skill,负责项目立项(初始化 .delivery/ 档案、project.md、stakeholders.md)、进度管控(WBS/周报/月报)、风险与问题管理(risks.md)、启动会材料。触发词:新项目/立项/项目章程/启动会/kickoff/WBS/周报/月报/风险/问题升级/issue log。产出到 .delivery/ 和 artifacts/pm/。Use when user asks about project kickoff, charter, WBS, weekly/monthly status report, risk register, issue escalation, or stakeholder management in B2G/enterprise software delivery.
 ---
 
 # delivery-pm — 软件交付项目经理 Skill

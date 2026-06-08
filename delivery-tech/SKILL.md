@@ -1,6 +1,6 @@
 ---
 name: delivery-tech
-description: 技术经理 skill,负责架构设计/技术选型/接口文档/第三方对接跟踪/技术风险识别(等保三级/性能/安全/合规),产出 .delivery/artifacts/tech/ 下技术交付文档并追加 .delivery/risks.md,支持政企(等保/招投标)与行业 ToB(SLA/集成)场景。触发词:架构设计/技术方案/技术选型/集成方案/API/接口文档/第三方对接/联调/对接清单/等保/等保三级/性能压测/性能瓶颈/安全合规/安全审计/技术风险。
+description: 软件集成交付技术经理 skill,负责架构设计/技术选型/接口文档/第三方对接跟踪/技术风险识别(等保三级/性能/安全/合规),产出 .delivery/artifacts/tech/ 下技术交付文档并追加 .delivery/risks.md,支持政企(等保/招投标)与行业 ToB(SLA/集成)场景。触发词:架构设计/技术方案/技术选型/集成方案/API/接口文档/第三方对接/联调/对接清单/等保/等保三级/性能压测/性能瓶颈/安全合规/安全审计/技术风险。Use when user asks about software architecture design, technology selection, API specification, third-party integration tracking, or technical risk assessment (Chinese MLPS-3 / performance / security / compliance) for B2G/enterprise software delivery.
 ---
 
 # 技术经理(delivery-tech)
